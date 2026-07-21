@@ -1,0 +1,6 @@
+{
+  "name": "ME Coin",
+  "description": "The official website for the $ME Solana meme coin - just a based degen smoking a cig.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
